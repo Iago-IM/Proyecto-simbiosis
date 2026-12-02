@@ -23,10 +23,14 @@ Exporta cada vista trabajada a PNG en `docs/modelos/imagenes/` y añade aquí su
 ### 3.1 Gestión de usuarios
 
 Pendiente. Imagen prevista: `clases-dominio-gestion-usuarios.png`. Fuente principal: acta §2 y acuerdos del apartado 9.
+<img width="1050" height="517" alt="usuarios" src="https://github.com/user-attachments/assets/5c61d758-0a0f-4ed5-9037-44d5b7999348" />
+
 
 ### 3.2 Gestión de recetas
 
 Pendiente. Imagen prevista: `clases-dominio-gestion-recetas.png`. Fuente principal: acta §3 y acuerdos del apartado 9.
+<img width="758" height="300" alt="recetas" src="https://github.com/user-attachments/assets/98d28077-9b76-4a39-9d95-a194925b66b0" />
+
 
 ### 3.3 Foro
 
